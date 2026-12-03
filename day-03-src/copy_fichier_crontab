@@ -1,0 +1,3 @@
+CRON_TZ=UTC
+0 6 * * * cd /home/erwan/Documents/codavent/day-03-src && /home/erwan/Documents/codavent/day-03-src/backup.sh >> /home/erwan/Documents/codavent/day-03-src/backup.log 2>&1
+
