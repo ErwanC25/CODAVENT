@@ -12,7 +12,7 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-01 | C, Python |
 | day-02 | PHP |
 | day-03 | Shell |
-| day-04 | À renseigner |
+| day-04 | C |
 | day-05 | À renseigner |
 | day-06 | À renseigner |
 | day-07 | À renseigner |
