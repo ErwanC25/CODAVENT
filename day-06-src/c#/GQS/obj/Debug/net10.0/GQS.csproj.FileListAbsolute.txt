@@ -1,0 +1,12 @@
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/GQS.GeneratedMSBuildEditorConfig.editorconfig
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/GQS.AssemblyInfoInputs.cache
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/GQS.AssemblyInfo.cs
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/GQS.csproj.CoreCompileInputs.cache
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/GQS.sourcelink.json
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/bin/Debug/net10.0/GQS.deps.json
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/bin/Debug/net10.0/GQS.dll
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/bin/Debug/net10.0/GQS.pdb
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/GQS.dll
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/refint/GQS.dll
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/GQS.pdb
+/home/erwan/Documents/codavent/day-06-src/c#/GQS/obj/Debug/net10.0/ref/GQS.dll

@@ -6,30 +6,30 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 
 ## Langages utilisés
 
-| Exercice | Langage(s) |
-|---|---|
-| day-00 | PHP |
-| day-01 | C, Python |
-| day-02 | PHP |
-| day-03 | Shell |
-| day-04 | C |
-| day-05 | À renseigner |
-| day-06 | À renseigner |
-| day-07 | À renseigner |
-| day-08 | À renseigner |
-| day-09 | À renseigner |
-| day-10 | À renseigner |
-| day-11 | À renseigner |
-| day-12 | À renseigner |
-| day-13 | À renseigner |
-| day-14 | À renseigner |
-| day-15 | À renseigner |
-| day-16 | À renseigner |
-| day-17 | À renseigner |
-| day-18 | À renseigner |
-| day-19 | À renseigner |
-| day-20 | À renseigner |
-| day-21 | À renseigner |
-| day-22 | À renseigner |
-| day-23 | À renseigner |
-| day-24 | À renseigner |
+| Exercice | Langage(s)    |
+| -------- | ------------- |
+| day-00   | PHP           |
+| day-01   | C, Python     |
+| day-02   | PHP           |
+| day-03   | Shell         |
+| day-04   | C             |
+| day-05   | SQL           |
+| day-06   | PHP, C#       |
+| day-07   | À renseigner |
+| day-08   | À renseigner |
+| day-09   | À renseigner |
+| day-10   | À renseigner |
+| day-11   | À renseigner |
+| day-12   | À renseigner |
+| day-13   | À renseigner |
+| day-14   | À renseigner |
+| day-15   | À renseigner |
+| day-16   | À renseigner |
+| day-17   | À renseigner |
+| day-18   | À renseigner |
+| day-19   | À renseigner |
+| day-20   | À renseigner |
+| day-21   | À renseigner |
+| day-22   | À renseigner |
+| day-23   | À renseigner |
+| day-24   | À renseigner |

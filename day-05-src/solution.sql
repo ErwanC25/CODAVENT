@@ -31,3 +31,4 @@ SELECT
 FROM ranked_elfes
 WHERE position <= 3
 ORDER BY workshop, position;
+
