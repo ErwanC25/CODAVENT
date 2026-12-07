@@ -1,0 +1,30 @@
+<?php
+
+namespace Workshop\Event;
+
+use DateTimeImmutable;
+use Workshop\TimeFormatter;
+
+final class LogoutEvent implements WorkshopEvent
+{
+    public function __construct(
+        private readonly DateTimeImmutable $timestamp,
+        private readonly string $elf
+    ) {}
+
+    public function timestamp(): DateTimeImmutable
+    {
+        return $this->timestamp;
+    }
+
+    public function elf(): string
+    {
+        return $this->elf;
+    }
+
+    public function __toString(): string
+    {
+        return '[' . TimeFormatter::format($this->timestamp) . '] '
+            . $this->elf . ' s’est déconnecté';
+    }
+}
