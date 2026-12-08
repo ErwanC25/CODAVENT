@@ -15,8 +15,8 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-04   | C             |
 | day-05   | SQL           |
 | day-06   | PHP, C#       |
-| day-07   | À renseigner |
-| day-08   | À renseigner |
+| day-07   | PHP           |
+| day-08   | README        |
 | day-09   | À renseigner |
 | day-10   | À renseigner |
 | day-11   | À renseigner |
