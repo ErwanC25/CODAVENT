@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GQS")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c18d26fba196c214612e2c0fb9d0a78a7e581fba")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26d4bb89e666a64d59a308008c76240b6d28c26a")]
 [assembly: System.Reflection.AssemblyProductAttribute("GQS")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GQS")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
