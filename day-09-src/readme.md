@@ -1,4 +1,3 @@
-
 # Chapitre 9 — Les températures fracturées
 
 Énoncé : [Calendrier de l’Avent CODA — jour 9](https://codadvent.fr/?day=9)
@@ -19,14 +18,6 @@ Les règles sont appliquées dans cet ordre :
    - écart inférieur ou égal à 10 : **RÉVEIL**.
 5. Toute séquence qui ne correspond à aucune règle est classée **STABLE**.
 
-## Contradiction dans l’énoncé et choix retenu
-
-L’énoncé donne `-4 0 6` comme exemple d’**OUVERTURE**, alors que la règle détaillée indique qu’un écart inférieur ou égal à 10 correspond à **RÉVEIL**. Cette séquence a un écart de 10.
-
-Le résultat attendu dans l’énoncé ne correspond pas non plus aux règles détaillées.
-
-J’ai choisi de suivre les **règles détaillées**, car elles définissent précisément les conditions de classification. Avec ce choix, l’exemple de l’énoncé ne donne pas les nombres annoncés.
-
 ## Ma solution en C++
 
 Le programme lit `measures` ligne par ligne, classe chaque séquence selon les règles ci-dessus, puis affiche le nombre de séquences dans chaque état.
@@ -39,7 +30,6 @@ Depuis le dossier `day-09-src` :
 g++ -std=c++17 -Wall -Wextra -pedantic main.cpp -o main
 ./main
 ```
-
 
 ```text
 DANGER: 20043
