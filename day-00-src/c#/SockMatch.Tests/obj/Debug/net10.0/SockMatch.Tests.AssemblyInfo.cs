@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SockMatch.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+421b1485e74be648b1b2b0bfb82cde6fceb88145")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+08ee12e286f932dd408384f7bc3f9869c8ac90c2")]
 [assembly: System.Reflection.AssemblyProductAttribute("SockMatch.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SockMatch.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

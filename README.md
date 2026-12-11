@@ -18,8 +18,8 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-07   | PHP           |
 | day-08   | README        |
 | day-09   | C++           |
-| day-10   | À renseigner |
-| day-11   | À renseigner |
+| day-10   | Shell         |
+| day-11   | PHP           |
 | day-12   | À renseigner |
 | day-13   | À renseigner |
 | day-14   | À renseigner |
