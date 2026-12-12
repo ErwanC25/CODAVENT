@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Zone introuvable</title>
+
+    <style>
+        :root {
+            color-scheme: dark;
+            font-family: system-ui, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            display: grid;
+            place-items: center;
+            overflow: hidden;
+            background:
+                radial-gradient(circle at 50% 35%, #5a2377 0, #1a1029 38%, #08060d 78%);
+            color: white;
+        }
+
+        .page {
+            position: relative;
+            width: min(700px, calc(100% - 40px));
+            text-align: center;
+        }
+
+        .code {
+            margin: 0;
+            font-size: clamp(110px, 25vw, 240px);
+            line-height: 0.8;
+            letter-spacing: -0.08em;
+            color: #d8a8ff;
+            opacity: 0.18;
+            user-select: none;
+        }
+
+        .message {
+            position: relative;
+            z-index: 2;
+            margin-top: 25px;
+        }
+
+        mind-flayer-toy {
+            display: block;
+            margin: 35px auto 0;
+        }
+    </style>
+</head>
+<body>
+    <main class="page">
+        <h1 class="code">404</h1>
+
+        <div class="message">
+            <p>Cette zone ne figure sur aucune carte.</p>
+            <p>Mais tu peux quand même rester un instant.</p>
+        </div>
+
+        <mind-flayer-toy></mind-flayer-toy>
+    </main>
+
+    <script>
+        class MindFlayerToy extends HTMLElement {
+            constructor() {
+                super();
+
+                const shadow = this.attachShadow({ mode: "open" });
+
+                shadow.innerHTML = `
+                    <style>
+                        :host {
+                            display: block;
+                        }
+
+                        .toy {
+                            position: relative;
+                            width: 210px;
+                            height: 210px;
+                            margin: auto;
+                            border: 1px solid rgba(255, 255, 255, 0.12);
+                            border-radius: 50%;
+                            background:
+                                radial-gradient(circle at 50% 45%, #b7ffe8 0 7%, transparent 8%),
+                                radial-gradient(circle at 50% 45%, #532b6e 0 30%, #1d1229 31% 48%, #09070d 49%);
+                            box-shadow:
+                                0 0 40px rgba(192, 125, 255, 0.28),
+                                inset 0 0 35px rgba(255, 255, 255, 0.08);
+                            animation: float 3s ease-in-out infinite;
+                        }
+
+                        .eyes {
+                            position: absolute;
+                            top: 78px;
+                            left: 50%;
+                            width: 70px;
+                            height: 18px;
+                            transform: translateX(-50%);
+                        }
+
+                        .eye {
+                            position: absolute;
+                            width: 18px;
+                            height: 18px;
+                            border-radius: 50%;
+                            background: #b7ffe8;
+                            box-shadow: 0 0 14px #b7ffe8;
+                            animation: blink 4s infinite;
+                        }
+
+                        .eye:first-child {
+                            left: 0;
+                        }
+
+                        .eye:last-child {
+                            right: 0;
+                        }
+
+                        .tentacles {
+                            position: absolute;
+                            left: 50%;
+                            bottom: 38px;
+                            width: 110px;
+                            height: 55px;
+                            transform: translateX(-50%);
+                        }
+
+                        .tentacle {
+                            position: absolute;
+                            bottom: 0;
+                            left: 50%;
+                            width: 7px;
+                            height: 50px;
+                            border-radius: 999px;
+                            background: #a66bd1;
+                            transform-origin: bottom;
+                            animation: wiggle 2s ease-in-out infinite alternate;
+                        }
+
+                        .tentacle:nth-child(1) { transform: translateX(-42px) rotate(35deg); }
+                        .tentacle:nth-child(2) { transform: translateX(-22px) rotate(18deg); animation-delay: -0.3s; }
+                        .tentacle:nth-child(3) { animation-delay: -0.6s; }
+                        .tentacle:nth-child(4) { transform: translateX(22px) rotate(-18deg); animation-delay: -0.9s; }
+                        .tentacle:nth-child(5) { transform: translateX(42px) rotate(-35deg); animation-delay: -1.2s; }
+
+                        @keyframes float {
+                            50% { transform: translateY(-12px) rotate(2deg); }
+                        }
+
+                        @keyframes blink {
+                            0%, 92%, 100% { transform: scaleY(1); }
+                            50% { transform: scaleY(0.1); }
+                        }
+
+                        @keyframes wiggle {
+                            to { rotate: 12deg; }
+                        }
+
+                        @media (prefers-reduced-motion: reduce) {
+                            .toy,
+                            .eye,
+                            .tentacle {
+                                animation: none;
+                            }
+                        }
+                    </style>
+
+                    <div class="toy" aria-label="Petite créature étrangère">
+                        <div class="eyes">
+                            <span class="eye"></span>
+                            <span class="eye"></span>
+                        </div>
+                    </div>
+                `;
+            }
+        }
+
+        customElements.define("mind-flayer-toy", MindFlayerToy);
+    </script>
+</body>
+</html>
