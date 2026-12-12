@@ -6,8 +6,9 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 
 ## Langages utilisés
 
+
 | Exercice | Langage(s)    |
-| -------- | ------------- |
+| ---------- | --------------- |
 | day-00   | PHP           |
 | day-01   | C, Python     |
 | day-02   | PHP           |
@@ -20,7 +21,7 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-09   | C++           |
 | day-10   | Shell         |
 | day-11   | PHP           |
-| day-12   | À renseigner |
+| day-12   | HTML          |
 | day-13   | À renseigner |
 | day-14   | À renseigner |
 | day-15   | À renseigner |
