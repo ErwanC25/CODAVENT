@@ -1,0 +1,51 @@
+.wall {
+    background: #1a1a1a;
+    padding: 40px 50px 60px;
+    border: 4px solid #333;
+    box-shadow: inset 0 0 30px #000;
+    text-align: center;
+}
+
+.wall h1 {
+    margin-bottom: 30px;
+    font-size: 2rem;
+}
+
+.alphabet {
+    display: grid;
+    grid-template-columns: repeat(13, 1fr);
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.letter {
+    position: relative;
+    width: 32px;
+    height: 48px;
+    color: #555;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.bulb {
+    position: absolute;
+    top: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #111;
+    opacity: 0.2;
+}
+
+.bulb.on {
+    opacity: 1;
+    box-shadow: 0 0 12px currentColor;
+}
+
+.wall p {
+    margin-top: 20px;
+    opacity: 0.6;
+    font-size: 0.9rem;
+}
