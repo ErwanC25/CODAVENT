@@ -23,7 +23,7 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-11   | PHP           |
 | day-12   | HTML          |
 | day-13   | Docker        |
-| day-14   | À renseigner |
+| day-14   | PHP           |
 | day-15   | À renseigner |
 | day-16   | À renseigner |
 | day-17   | À renseigner |

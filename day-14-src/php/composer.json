@@ -1,0 +1,21 @@
+{
+  "name": "coda/authentication",
+  "require": {
+    "php": ">=8.1",
+    "pestphp/pest": "^4.1"
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Authentication\\": "src/Authentication",
+      "Tests\\": "tests"
+    }
+  },
+  "scripts": {
+    "test": "vendor/bin/pest"
+  }
+}
