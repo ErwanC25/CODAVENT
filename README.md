@@ -26,7 +26,7 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-14   | PHP           |
 | day-15   | JS            |
 | day-16   | C++           |
-| day-17   | À renseigner |
+| day-17   | C#            |
 | day-18   | À renseigner |
 | day-19   | À renseigner |
 | day-20   | À renseigner |

@@ -1,0 +1,14 @@
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/bin/Debug/net10.0/.msCoverageSourceRootsMapping_Detector.Tests
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/bin/Debug/net10.0/CoverletSourceRootsMapping_Detector.Tests
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/bin/Debug/net10.0/xunit.abstractions.dll
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/bin/Debug/net10.0/xunit.runner.visualstudio.testadapter.dll
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/bin/Debug/net10.0/Detector.Tests.deps.json
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/bin/Debug/net10.0/Detector.Tests.runtimeconfig.json
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/obj/Debug/net10.0/Detector.Tests.GeneratedMSBuildEditorConfig.editorconfig
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/obj/Debug/net10.0/Detector.Tests.AssemblyInfoInputs.cache
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/obj/Debug/net10.0/Detector.Tests.AssemblyInfo.cs
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/obj/Debug/net10.0/Detector.6962F6F1.Up2Date
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/obj/Debug/net10.0/Detector.Tests.genruntimeconfig.cache
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/obj/Debug/net10.0/Detector.Tests.csproj.AssemblyReference.cache
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/obj/Debug/net10.0/Detector.Tests.csproj.CoreCompileInputs.cache
+/home/erwan/Documents/codavent/day-17-src/c#/Detector.Tests/obj/Debug/net10.0/Detector.Tests.sourcelink.json

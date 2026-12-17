@@ -1,0 +1,12 @@
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/bin/Debug/net10.0/Detector.deps.json
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/Detector.GeneratedMSBuildEditorConfig.editorconfig
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/Detector.AssemblyInfoInputs.cache
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/Detector.AssemblyInfo.cs
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/bin/Debug/net10.0/Detector.dll
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/bin/Debug/net10.0/Detector.pdb
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/Detector.csproj.CoreCompileInputs.cache
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/Detector.sourcelink.json
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/Detector.dll
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/refint/Detector.dll
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/Detector.pdb
+/home/erwan/Documents/codavent/day-17-src/c#/Detector/obj/Debug/net10.0/ref/Detector.dll
