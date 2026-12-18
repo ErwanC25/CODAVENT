@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Sleigh.Test/Sleigh.Test.csproj" />
+  <Project Path="Sleigh/Sleigh.csproj" />
+</Solution>

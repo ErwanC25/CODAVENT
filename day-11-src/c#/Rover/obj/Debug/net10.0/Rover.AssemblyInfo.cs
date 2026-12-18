@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Rover")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d443c630994c2d4e650200a7baa7c7e240a32fac")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b344aab75a7fb05286c9ab3725326ab7cedcf7b8")]
 [assembly: System.Reflection.AssemblyProductAttribute("Rover")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Rover")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,12 @@
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/bin/Debug/net10.0/Sleigh.deps.json
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/bin/Debug/net10.0/Sleigh.dll
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/bin/Debug/net10.0/Sleigh.pdb
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/Sleigh.GeneratedMSBuildEditorConfig.editorconfig
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/Sleigh.AssemblyInfoInputs.cache
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/Sleigh.AssemblyInfo.cs
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/Sleigh.csproj.CoreCompileInputs.cache
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/Sleigh.sourcelink.json
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/Sleigh.dll
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/refint/Sleigh.dll
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/Sleigh.pdb
+/home/erwan/Documents/codavent/day-18-src/c#/Sleigh/obj/Debug/net10.0/ref/Sleigh.dll

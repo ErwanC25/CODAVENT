@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <TargetFramework>net10.0</TargetFramework>
+        <ImplicitUsings>enable</ImplicitUsings>
+        <Nullable>disable</Nullable>
+        <PackageId>SantaChristmasList.Operations</PackageId>
+        <Authors>SantaChristmasList.Operations</Authors>
+        <Company>SantaChristmasList.Operations</Company>
+        <Product>SantaChristmasList.Operations</Product>
+        <LangVersion>latestmajor</LangVersion>
+    </PropertyGroup>
+
+</Project>
