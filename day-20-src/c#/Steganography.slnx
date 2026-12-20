@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Steganography.Tests/Steganography.Tests.csproj" />
+  <Project Path="Steganography/Steganography.csproj" />
+</Solution>

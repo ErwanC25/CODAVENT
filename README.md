@@ -28,7 +28,7 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-16   | C++           |
 | day-17   | C#            |
 | day-18   | C#            |
-| day-19   | À renseigner |
+| day-19   | Git           |
 | day-20   | À renseigner |
 | day-21   | À renseigner |
 | day-22   | À renseigner |
