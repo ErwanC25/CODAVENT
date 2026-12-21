@@ -30,7 +30,7 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-18   | C#            |
 | day-19   | Git           |
 | day-20   | Java          |
-| day-21   | À renseigner |
+| day-21   | JavaScript    |
 | day-22   | À renseigner |
 | day-23   | À renseigner |
 | day-24   | À renseigner |
