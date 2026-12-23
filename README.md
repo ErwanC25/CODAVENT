@@ -31,6 +31,6 @@ J’y rassemble mes solutions pour garder une trace de mon parcours. Pour les d�
 | day-19   | Git           |
 | day-20   | Java          |
 | day-21   | JavaScript    |
-| day-22   | À renseigner |
-| day-23   | À renseigner |
+| day-22   | C++           |
+| day-23   | C++           |
 | day-24   | À renseigner |
